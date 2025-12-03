@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - My To-Do List</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navigation.css">
+  <link rel="stylesheet" href="css/user-profile.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">📝 To-Do List</a>
+      <button class="nav-toggle" id="nav-toggle">☰</button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="statistics.html" class="nav-link">Statistics</a></li>
+        <li><a href="categories.html" class="nav-link">Categories</a></li>
+        <li><a href="archive.html" class="nav-link">Archive</a></li>
+        <li><a href="settings.html" class="nav-link">Settings</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+      </ul>
+      
+      <!-- User Profile Dropdown -->
+      <div class="user-profile" id="user-profile">
+        <div class="user-avatar" id="user-avatar">U</div>
+        <div class="user-dropdown" id="user-dropdown">
+          <div class="user-info">
+            <div class="user-name" id="user-name">User</div>
+            <div class="user-email" id="user-email">user@example.com</div>
+          </div>
+          <button class="logout-btn" id="logout-btn">Logout</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1>ℹ️ About To-Do List</h1>
+
+    <!-- App Description -->
+    <div class="about-section">
+      <h2>📝 Overview</h2>
+      <p>A fully-featured, modern to-do list application with advanced task management capabilities, built with vanilla JavaScript, HTML, and CSS. This multi-page application provides a comprehensive solution for organizing your personal and work tasks efficiently.</p>
+    </div>
+
+    <!-- Features -->
+    <div class="about-section">
+      <h2>✨ Key Features</h2>
+      <div class="features-grid">
+        <div class="feature-item">
+          <h3>🏠 Home</h3>
+          <p>Main task management with drag-and-drop reordering, search, filter, and quick stats.</p>
+        </div>
+        <div class="feature-item">
+          <h3>📊 Statistics</h3>
+          <p>Comprehensive analytics dashboard with completion rates, category breakdown, and priority tracking.</p>
+        </div>
+        <div class="feature-item">
+          <h3>📁 Categories</h3>
+          <p>Organize tasks by Personal and Work categories with individual progress tracking.</p>
+        </div>
+        <div class="feature-item">
+          <h3>📦 Archive</h3>
+          <p>View and manage completed tasks with restore and export capabilities.</p>
+        </div>
+        <div class="feature-item">
+          <h3>⚙️ Settings</h3>
+          <p>Customize appearance, manage data, sort tasks, and perform bulk actions.</p>
+        </div>
+        <div class="feature-item">
+          <h3>💾 Data Management</h3>
+          <p>Import/Export tasks, undo/redo functionality, and automatic localStorage persistence.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- How to Use -->
+    <div class="about-section">
+      <h2>📖 How to Use</h2>
+      <div class="guide-steps">
+        <div class="guide-step">
+          <span class="step-number">1</span>
+          <div class="step-content">
+            <h3>Add Tasks</h3>
+            <p>Go to the Home page and use the form to add new tasks with title, category, due date, and priority.</p>
+          </div>
+        </div>
+        <div class="guide-step">
+          <span class="step-number">2</span>
+          <div class="step-content">
+            <h3>Organize</h3>
+            <p>Drag and drop to reorder tasks, use search and filters to find specific tasks quickly.</p>
+          </div>
+        </div>
+        <div class="guide-step">
+          <span class="step-number">3</span>
+          <div class="step-content">
+            <h3>Track Progress</h3>
+            <p>Check the Statistics page for detailed insights into your task completion and productivity.</p>
+          </div>
+        </div>
+        <div class="guide-step">
+          <span class="step-number">4</span>
+          <div class="step-content">
+            <h3>Manage Categories</h3>
+            <p>Visit the Categories page to view and manage tasks by Personal or Work categories.</p>
+          </div>
+        </div>
+        <div class="guide-step">
+          <span class="step-number">5</span>
+          <div class="step-content">
+            <h3>Archive & Export</h3>
+            <p>Completed tasks are automatically archived. Export your data anytime from Settings or Archive pages.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Technical Details -->
+    <div class="about-section">
+      <h2>🔧 Technical Details</h2>
+      <div class="tech-grid">
+        <div class="tech-item">
+          <h4>Frontend</h4>
+          <ul>
+            <li>HTML5</li>
+            <li>CSS3 (Flexbox, Grid, Animations)</li>
+            <li>Vanilla JavaScript (ES6+)</li>
+          </ul>
+        </div>
+        <div class="tech-item">
+          <h4>Features</h4>
+          <ul>
+            <li>LocalStorage API</li>
+            <li>SortableJS (Drag & Drop)</li>
+            <li>Responsive Design</li>
+            <li>Dark Mode</li>
+          </ul>
+        </div>
+        <div class="tech-item">
+          <h4>Architecture</h4>
+          <ul>
+            <li>Multi-page Application</li>
+            <li>Modular JavaScript</li>
+            <li>Shared Utilities</li>
+            <li>Component-based CSS</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Version Info -->
+    <div class="about-section">
+      <h2>📌 Version Information</h2>
+      <div class="version-info">
+        <div class="version-item">
+          <span class="version-label">Version:</span>
+          <span class="version-value">2.0</span>
+        </div>
+        <div class="version-item">
+          <span class="version-label">Release Date:</span>
+          <span class="version-value">December 2024</span>
+        </div>
+        <div class="version-item">
+          <span class="version-label">Type:</span>
+          <span class="version-value">Multi-Page Web Application</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Credits -->
+    <div class="about-section">
+      <h2>🙏 Credits</h2>
+      <p><strong>SortableJS:</strong> For providing the drag-and-drop functionality</p>
+      <p><strong>Modern Web Technologies:</strong> HTML5, CSS3, and JavaScript ES6+</p>
+      <p><strong>Design Inspiration:</strong> Modern UI/UX principles and best practices</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="about-section">
+      <h2>🔗 Quick Links</h2>
+      <div class="quick-links">
+        <a href="index.html" class="link-btn">🏠 Go to Home</a>
+        <a href="statistics.html" class="link-btn">📊 View Statistics</a>
+        <a href="settings.html" class="link-btn">⚙️ Open Settings</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Notification Container -->
+  <div id="notification-container"></div>
+  
+  <!-- Firebase Scripts -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+  
+  <!-- App Scripts -->
+  <script src="js/firebase-config.js"></script>
+  <script src="js/shared.js"></script>
+  <script>
+    // Mobile navigation
+    const navToggle = document.getElementById('nav-toggle');
+    const navMenu = document.getElementById('nav-menu');
+    
+    navToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+  </script>
+
+</body>
+</html>

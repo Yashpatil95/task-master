@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Archive - My To-Do List</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navigation.css">
+  <link rel="stylesheet" href="css/user-profile.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">📝 To-Do List</a>
+      <button class="nav-toggle" id="nav-toggle">☰</button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="statistics.html" class="nav-link">Statistics</a></li>
+        <li><a href="categories.html" class="nav-link">Categories</a></li>
+        <li><a href="archive.html" class="nav-link">Archive</a></li>
+        <li><a href="settings.html" class="nav-link">Settings</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+      </ul>
+      
+      <!-- User Profile Dropdown -->
+      <div class="user-profile" id="user-profile">
+        <div class="user-avatar" id="user-avatar">U</div>
+        <div class="user-dropdown" id="user-dropdown">
+          <div class="user-info">
+            <div class="user-name" id="user-name">User</div>
+            <div class="user-email" id="user-email">user@example.com</div>
+          </div>
+          <button class="logout-btn" id="logout-btn">Logout</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1>📦 Archived Tasks</h1>
+
+    <!-- Archive Info -->
+    <div class="archive-info">
+      <p>View and manage your completed tasks. You can restore tasks back to active or permanently delete them.</p>
+      <div class="archive-stats">
+        <span class="archive-stat-item">
+          <strong id="archived-count">0</strong> Archived Tasks
+        </span>
+      </div>
+    </div>
+
+    <!-- Search -->
+    <div id="controls">
+      <div class="control-group">
+        <input type="text" id="search-input" placeholder="Search archived tasks...">
+      </div>
+    </div>
+
+    <!-- Bulk Actions -->
+    <div class="archive-actions">
+      <button id="restore-all-btn" class="action-btn success-btn">↶ Restore All</button>
+      <button id="delete-all-archived-btn" class="action-btn danger-btn">🗑️ Delete All Archived</button>
+      <button id="export-archived-btn" class="action-btn">📥 Export Archived</button>
+    </div>
+
+    <!-- Archived Tasks List -->
+    <div id="archived-tasks"></div>
+
+    <!-- Empty State -->
+    <div id="empty-state" class="no-tasks-message" style="display: none;">
+      <p>📭 No archived tasks yet!</p>
+      <p style="font-size: 0.9em; margin-top: 10px;">Completed tasks will appear here.</p>
+    </div>
+
+  </div>
+
+  <!-- Notification Container -->
+  <div id="notification-container"></div>
+  
+  <!-- Firebase Scripts -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+  
+  <!-- App Scripts -->
+  <script src="js/firebase-config.js"></script>
+  <script src="js/shared.js"></script>
+  <script src="js/archive.js"></script>
+
+</body>
+</html>

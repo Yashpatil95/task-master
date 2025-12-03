@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Categories - My To-Do List</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navigation.css">
+  <link rel="stylesheet" href="css/user-profile.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">📝 To-Do List</a>
+      <button class="nav-toggle" id="nav-toggle">☰</button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="statistics.html" class="nav-link">Statistics</a></li>
+        <li><a href="categories.html" class="nav-link">Categories</a></li>
+        <li><a href="archive.html" class="nav-link">Archive</a></li>
+        <li><a href="settings.html" class="nav-link">Settings</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+      </ul>
+      
+      <!-- User Profile Dropdown -->
+      <div class="user-profile" id="user-profile">
+        <div class="user-avatar" id="user-avatar">U</div>
+        <div class="user-dropdown" id="user-dropdown">
+          <div class="user-info">
+            <div class="user-name" id="user-name">User</div>
+            <div class="user-email" id="user-email">user@example.com</div>
+          </div>
+          <button class="logout-btn" id="logout-btn">Logout</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1>📁 Categories</h1>
+
+    <!-- Category Overview -->
+    <div class="category-overview">
+      <div class="category-card personal-card">
+        <div class="category-header">
+          <h2>👤 Personal</h2>
+          <span class="category-count" id="personal-count">0 tasks</span>
+        </div>
+        <div class="category-progress">
+          <div class="progress-bar-small">
+            <div class="progress-fill" id="personal-progress"></div>
+          </div>
+          <span class="progress-label" id="personal-progress-text">0% Complete</span>
+        </div>
+        <button class="view-category-btn" data-category="Personal">View Tasks</button>
+      </div>
+
+      <div class="category-card work-card">
+        <div class="category-header">
+          <h2>💼 Work</h2>
+          <span class="category-count" id="work-count">0 tasks</span>
+        </div>
+        <div class="category-progress">
+          <div class="progress-bar-small">
+            <div class="progress-fill" id="work-progress"></div>
+          </div>
+          <span class="progress-label" id="work-progress-text">0% Complete</span>
+        </div>
+        <button class="view-category-btn" data-category="Work">View Tasks</button>
+      </div>
+    </div>
+
+    <!-- Category Tasks Section -->
+    <div id="category-tasks-section" style="display: none;">
+      <div class="section-header">
+        <h2 id="category-title">Category Tasks</h2>
+        <button id="back-btn" class="action-btn">← Back to Categories</button>
+      </div>
+
+      <!-- Controls -->
+      <div id="controls">
+        <div class="control-group">
+          <input type="text" id="search-input" placeholder="Search tasks...">
+          <select id="filter-select">
+            <option value="all">All Tasks</option>
+            <option value="active">Active</option>
+            <option value="completed">Completed</option>
+          </select>
+          <select id="sort-select">
+            <option value="created">Sort by Created</option>
+            <option value="priority">Sort by Priority</option>
+            <option value="dueDate">Sort by Due Date</option>
+            <option value="alphabetical">Sort A-Z</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Tasks List -->
+      <div id="category-tasks"></div>
+
+      <!-- Empty State -->
+      <div id="empty-state" class="no-tasks-message" style="display: none;">
+        <p>No tasks in this category</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Notification Container -->
+  <div id="notification-container"></div>
+  
+  <!-- Firebase Scripts -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+  
+  <!-- App Scripts -->
+  <script src="js/firebase-config.js"></script>
+  <script src="js/shared.js"></script>
+  <script src="js/categories.js"></script>
+
+</body>
+</html>

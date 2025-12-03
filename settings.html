@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings - My To-Do List</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navigation.css">
+  <link rel="stylesheet" href="css/user-profile.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">📝 To-Do List</a>
+      <button class="nav-toggle" id="nav-toggle">☰</button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="statistics.html" class="nav-link">Statistics</a></li>
+        <li><a href="categories.html" class="nav-link">Categories</a></li>
+        <li><a href="archive.html" class="nav-link">Archive</a></li>
+        <li><a href="settings.html" class="nav-link">Settings</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+      </ul>
+      
+      <!-- User Profile Dropdown -->
+      <div class="user-profile" id="user-profile">
+        <div class="user-avatar" id="user-avatar">U</div>
+        <div class="user-dropdown" id="user-dropdown">
+          <div class="user-info">
+            <div class="user-name" id="user-name">User</div>
+            <div class="user-email" id="user-email">user@example.com</div>
+          </div>
+          <button class="logout-btn" id="logout-btn">Logout</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1>⚙️ Settings</h1>
+
+    <!-- Appearance Settings -->
+    <div class="settings-section">
+      <h2>🎨 Appearance</h2>
+      <div class="setting-item">
+        <div class="setting-info">
+          <h3>Dark Mode</h3>
+          <p>Switch between light and dark themes</p>
+        </div>
+        <button id="dark-mode-toggle" class="setting-btn">Toggle Dark Mode</button>
+      </div>
+    </div>
+
+    <!-- Data Management -->
+    <div class="settings-section">
+      <h2>💾 Data Management</h2>
+      
+      <div class="setting-item">
+        <div class="setting-info">
+          <h3>Export Tasks</h3>
+          <p>Download all your tasks as a JSON file</p>
+        </div>
+        <button id="export-btn" class="setting-btn">📥 Export</button>
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-info">
+          <h3>Import Tasks</h3>
+          <p>Upload tasks from a JSON file</p>
+        </div>
+        <button id="import-btn" class="setting-btn">📤 Import</button>
+      </div>
+    </div>
+
+    <!-- Sort Options -->
+    <div class="settings-section">
+      <h2>🔄 Sort Tasks</h2>
+      <p class="section-description">Apply sorting to all tasks on the home page</p>
+      <div class="sort-buttons">
+        <button id="sort-priority" class="sort-btn">By Priority</button>
+        <button id="sort-date" class="sort-btn">By Due Date</button>
+        <button id="sort-created" class="sort-btn">By Created Date</button>
+        <button id="sort-alpha" class="sort-btn">Alphabetically</button>
+      </div>
+    </div>
+
+    <!-- Bulk Actions -->
+    <div class="settings-section">
+      <h2>⚡ Bulk Actions</h2>
+      
+      <div class="setting-item">
+        <div class="setting-info">
+          <h3>Mark All as Complete</h3>
+          <p>Complete all active tasks at once</p>
+        </div>
+        <button id="mark-all-complete" class="setting-btn success-btn">✓ Mark All Complete</button>
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-info">
+          <h3>Delete Completed Tasks</h3>
+          <p>Remove all completed tasks permanently</p>
+        </div>
+        <button id="delete-completed" class="setting-btn danger-btn">🗑️ Delete Completed</button>
+      </div>
+    </div>
+
+    <!-- History Controls -->
+    <div class="settings-section">
+      <h2>↶ History</h2>
+      <p class="section-description">Undo or redo recent changes</p>
+      <div class="history-buttons">
+        <button id="undo-btn" class="history-btn">↶ Undo (Ctrl+Z)</button>
+        <button id="redo-btn" class="history-btn">↷ Redo (Ctrl+Shift+Z)</button>
+      </div>
+    </div>
+
+    <!-- Keyboard Shortcuts -->
+    <div class="settings-section">
+      <h2>⌨️ Keyboard Shortcuts</h2>
+      <div class="shortcuts-list">
+        <div class="shortcut-item">
+          <span class="shortcut-key">Ctrl + Z</span>
+          <span class="shortcut-desc">Undo last action</span>
+        </div>
+        <div class="shortcut-item">
+          <span class="shortcut-key">Ctrl + Shift + Z</span>
+          <span class="shortcut-desc">Redo action</span>
+        </div>
+        <div class="shortcut-item">
+          <span class="shortcut-key">Ctrl + E</span>
+          <span class="shortcut-desc">Export tasks</span>
+        </div>
+        <div class="shortcut-item">
+          <span class="shortcut-key">Ctrl + I</span>
+          <span class="shortcut-desc">Import tasks</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- App Information -->
+    <div class="settings-section">
+      <h2>ℹ️ Information</h2>
+      <div class="info-grid">
+        <div class="info-item">
+          <span class="info-label">Version:</span>
+          <span class="info-value">2.0</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">Total Tasks:</span>
+          <span class="info-value" id="total-tasks-count">0</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">Storage Used:</span>
+          <span class="info-value" id="storage-used">0 KB</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Notification Container -->
+  <div id="notification-container"></div>
+  
+  <!-- Hidden file input for import -->
+  <input type="file" id="file-input" accept=".json" style="display: none;">
+  
+  <!-- Firebase Scripts -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+  
+  <!-- App Scripts -->
+  <script src="js/firebase-config.js"></script>
+  <script src="js/shared.js"></script>
+  <script src="js/settings.js"></script>
+
+</body>
+</html>

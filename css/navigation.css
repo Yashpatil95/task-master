@@ -1,0 +1,173 @@
+/* ============================================
+   NAVIGATION BAR STYLES
+   ============================================ */
+
+.navbar {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  padding: 15px 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  margin-bottom: 30px;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.nav-brand {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #667eea;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-brand:hover {
+  color: #5568d3;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #333;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95em;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.nav-link:hover {
+  background: #f0f0f0;
+  color: #667eea;
+  transform: translateY(-2px);
+}
+
+.nav-link.active {
+  background: #667eea;
+  color: white;
+}
+
+.nav-link.active:hover {
+  background: #5568d3;
+  color: white;
+}
+
+/* Mobile menu toggle button */
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.5em;
+  color: #667eea;
+  cursor: pointer;
+  padding: 5px;
+}
+
+/* Dark mode styles for navigation */
+body.dark-mode .navbar {
+  background: rgba(45, 45, 68, 0.95);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode .nav-brand {
+  color: #8b9dc3;
+}
+
+body.dark-mode .nav-brand:hover {
+  color: #a0b3d8;
+}
+
+body.dark-mode .nav-link {
+  color: #e0e0e0;
+}
+
+body.dark-mode .nav-link:hover {
+  background: #1a1a2e;
+  color: #8b9dc3;
+}
+
+body.dark-mode .nav-link.active {
+  background: #8b9dc3;
+  color: #1a1a2e;
+}
+
+body.dark-mode .nav-link.active:hover {
+  background: #a0b3d8;
+}
+
+body.dark-mode .nav-toggle {
+  color: #8b9dc3;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .nav-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-toggle {
+    display: block;
+    position: absolute;
+    top: 15px;
+    right: 20px;
+  }
+
+  .nav-menu {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    gap: 5px;
+    margin-top: 10px;
+  }
+
+  .nav-menu.active {
+    display: flex;
+  }
+
+  .nav-link {
+    width: 100%;
+    text-align: left;
+  }
+
+  .nav-brand {
+    font-size: 1.3em;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 12px 0;
+  }
+
+  .nav-brand {
+    font-size: 1.2em;
+  }
+
+  .nav-link {
+    padding: 8px 15px;
+    font-size: 0.9em;
+  }
+}
